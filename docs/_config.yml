@@ -1,0 +1,10 @@
+# GitHub Pages settings for the project web page (Settings > Pages > Deploy from a branch > main, /docs).
+title: VIN-AI for VinSearch online
+description: Open-source AI agent that finds OEM part numbers in VinSearch online by VIN and writes them back to Asana.
+url: "https://YOUR-GITHUB-USERNAME.github.io"
+baseurl: "/vin-ai-for-vinsearch"
+lang: en
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag

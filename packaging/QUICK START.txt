@@ -1,0 +1,46 @@
+VIN-AI - quick start
+====================
+
+VIN-AI finds the OEM codes for the cards in Asana: it takes each card in "Pendientes",
+looks the parts up in VinSearch, writes "codigo ..." under each part and moves the card.
+
+You need
+- Windows 10 or 11 with Google Chrome.
+- A Gemini API key (https://aistudio.google.com/apikey, with billing turned on).
+- An Asana token and the link of the Asana board.
+- A VinSearch subscription.
+
+
+FIRST TIME
+1. Put VIN-AI.exe anywhere (for example on the Desktop) and double-click it.
+   If Windows says "Windows protected your PC": click "More info", then "Run anyway".
+2. The Settings window opens. Paste:
+   - the Gemini API key,
+   - the Asana token (Asana > profile picture > Settings > Apps > Manage developer apps >
+     + Create new token),
+   - the link of the Asana board (copy it from the browser's address bar).
+   Press Save. The Activity box shows a line for each: [ok] means it works.
+3. Press "Open Chrome". In that Chrome window, log in to VinSearch and open the remote
+   desktop with the brand tiles. VIN-AI never sees or stores your password.
+
+
+EVERY DAY
+1. Open VIN-AI. If the VinSearch window says "Closed", press "Open Chrome", log in to
+   VinSearch if it asks, and open the remote desktop with the brand tiles.
+2. Press "Start". The agent does the cards in "Pendientes" one by one and moves each to
+   "Encontrados", "+- / Encontrados" or "No encontrados". Then it looks for new cards
+   every 5 minutes ("Look now" looks at once).
+3. Leave the agent's Chrome window open. Other windows may cover it, but do not minimize it
+   and do not click in it while the agent works.
+4. If a window "VIN agent needs you" appears, read it and answer Yes or No.
+5. "Stop" stops the agent after its current step. A card it was working on stays in
+   "Pendientes" and is done next time.
+
+
+GOOD TO KNOW
+- A new card waits 2 minutes after its last edit, in case someone is still typing it.
+- "Open results folder" shows each run: the codes, the reasons and a screenshot as proof.
+- "Check setup" checks Chrome, the Gemini key and Asana again.
+- Settings and the VinSearch login are kept on this computer (in %LOCALAPPDATA%\VIN-AI).
+  A newer VIN-AI.exe keeps them: just replace the old file.
+- Only one VIN-AI can be open at a time.

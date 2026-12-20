@@ -1,0 +1,6 @@
+google-genai>=2.7.0
+playwright>=1.55
+python-dotenv>=1.0
+pillow>=11
+pytest>=8
+pyinstaller>=6.10  # only to build the desktop app (build_exe.bat)
